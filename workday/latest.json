@@ -1,8 +1,8 @@
 {
     "appId":  "workday320",
-    "version":  "1.12.8.0",
-    "url":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/tag/workday-v1.12.8",
-    "notes":  "○ 봄(학년말)방학 설정 기능 추가\r\n○ 방학중 청소일 조정 기능 추가\r\n○ 기간을 설정하여 소정근로일 계산 기능 추가",
-    "downloadUrl":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/download/workday-v1.12.8/Workday-1.12.8.exe",
-    "sha256":  "d8501aa0ddb1e41b62bae2f7b2ddf0a2d13fc151a72d02266b180880fd275e35"
+    "version":  "1.13.0.0",
+    "url":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/tag/workday-v1.13.0",
+    "notes":  "○비동의자 편성 로직 개선",
+    "downloadUrl":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/download/workday-v1.13.0/Workday-1.13.0.exe",
+    "sha256":  "10296ebc004b881943f650a54412a4a071b658f6e97d7f2b6495db03b2cac6d1"
 }
