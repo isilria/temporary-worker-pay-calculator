@@ -1,8 +1,8 @@
 {
     "appId":  "workday320",
-    "version":  "1.13.1.0",
-    "url":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/tag/workday-v1.13.1",
-    "notes":  "○ 사용성 개선",
-    "downloadUrl":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/download/workday-v1.13.1/Workday-1.13.1.exe",
-    "sha256":  "e0cd4b82bfb7670f12176cb198b6fccbd5eca20ce216c5d8e2a6b7bb2410653e"
+    "version":  "1.13.4.0",
+    "url":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/tag/workday-v1.13.4",
+    "notes":  "○ 작업 불러오기 기능 추가",
+    "downloadUrl":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/download/workday-v1.13.4/Workday-1.13.4.exe",
+    "sha256":  "63cb0119266cee8c39b69a020ff7266b2e7a924898aa7a5f798544220c83fb36"
 }
