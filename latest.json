@@ -1,8 +1,8 @@
 {
     "appId":  "shortpay",
-    "version":  "1.9.5.0",
-    "url":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/tag/v1.9.5",
-    "notes":  "○ 작업 불러오기 기능 개선",
-    "downloadUrl":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/download/v1.9.5/ShortTermPayroll-1.9.5.exe",
-    "sha256":  "089753ca40c2b5074824060bcfaf538efa4d23bf55616de961a398c7be2ff8ca"
+    "version":  "1.10.0.0",
+    "url":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/tag/v1.10.0",
+    "notes":  "○ 교육비　입력　기능　개선",
+    "downloadUrl":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/download/v1.10.0/ShortTermPayroll-1.10.0.exe",
+    "sha256":  "454ee620b7292d1ac7369602496d4704f92df8903d89c89ca59197b953acbbc3"
 }
