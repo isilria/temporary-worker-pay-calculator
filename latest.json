@@ -1,8 +1,8 @@
 {
     "appId":  "shortpay",
-    "version":  "1.11.0.0",
-    "url":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/tag/v1.11.0",
-    "notes":  "○ 공정수당　및　적정임금　계산　기능　추가",
-    "downloadUrl":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/download/v1.11.0/ShortTermPayroll-1.11.0.exe",
-    "sha256":  "39e83d3ceb3aeabb689646a241720d79cbae8a6958da803a8c8f77ac632b6c03"
+    "version":  "1.12.0.0",
+    "url":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/tag/v1.12.0",
+    "notes":  "2027년 고용보험 요율 적용\r\n공정수당 및 적정임금 계산 기능 추가\r\n(2027년 임금테이블은 2026년 임시 적용, 퇴직소득세 계산 임시 적용)",
+    "downloadUrl":  "https://github.com/isilria/temporary-worker-pay-calculator/releases/download/v1.12.0/ShortTermPayroll-1.12.0.exe",
+    "sha256":  "1c33beaef2b1bef77398d577ffb105a85c09c521e3386e917e8d6e16d3bde1b1"
 }
