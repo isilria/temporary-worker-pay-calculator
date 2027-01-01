@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "sourceUrl": "https://www.data.go.kr/data/15012690/openapi.do",
-  "fetchedAtUtc": "2026-12-31T11:00:26Z",
+  "fetchedAtUtc": "2027-01-01T00:40:28Z",
   "requestedYears": [
-    2026,
     2027,
     2028,
     2029,
-    2030
+    2030,
+    2031
   ],
   "unavailableYears": [
     2029,
-    2030
+    2030,
+    2031
   ],
   "years": [
     {
